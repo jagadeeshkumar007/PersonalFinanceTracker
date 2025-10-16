@@ -1,0 +1,49 @@
+package com.pft.model;
+
+public class SystemConfig {
+
+	private Integer id;
+
+	private String key;
+
+	private String value;
+
+	private String description;
+
+	// Default constructor
+	public SystemConfig() {
+	}
+
+	// Getters and Setters
+	public Integer getId() {
+		return id;
+	}
+
+	public void setId(Integer id) {
+		this.id = id;
+	}
+
+	public String getKey() {
+		return key;
+	}
+
+	public void setKey(String key) {
+		this.key = key;
+	}
+
+	public String getValue() {
+		return value;
+	}
+
+	public void setValue(String value) {
+		this.value = value;
+	}
+
+	public String getDescription() {
+		return description;
+	}
+
+	public void setDescription(String description) {
+		this.description = description;
+	}
+}

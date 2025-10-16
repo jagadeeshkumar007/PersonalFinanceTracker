@@ -1,0 +1,5 @@
+eclipse.preferences.version=1
+encoding//src/main/webapp/WEB-INF/views/auth/login.jsp=UTF-8
+encoding//src/main/webapp/WEB-INF/views/dashboard.jsp=UTF-8
+encoding//src/main/webapp/WEB-INF/views/expense/investment.jsp=UTF-8
+encoding//src/main/webapp/WEB-INF/views/income/income.jsp=UTF-8
